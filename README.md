@@ -17,29 +17,29 @@
 - Performance Engineering
 
 # 🛠 Tech Stack
-<p><img src="https://skillicons.dev/icons?i=c,cpp,python,go,ts,kotlin" /></p>
+<p><img src="https://skillicons.dev/icons?i=c,cpp,python,go,ts,kotlin" height="32" /></p>
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask" height="32" />
 </p>
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" height="32" />
 </p>
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis" />
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis" height="32" />
 </p>
 
 <p>
-<img src="https://skillicons.dev/icons?i=docker,aws,nginx,apache" />
+<img src="https://skillicons.dev/icons?i=docker,aws,nginx,apache" height="32" />
 </p>
 
 <p>
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,numpy,keras" />
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,numpy,keras" height="32" />
 </p>
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,figma,raspberrypi" />
+<img src="https://skillicons.dev/icons?i=git,github,figma,raspberrypi" height="32" />
 </p>
 
 # 🌐 Connect With Me
